@@ -1,30 +1,8 @@
 {
   "name": "browser-tweaks",
   "version": "1.0.0",
-  "description": "",
-  "main": "index.js",
+  "private": true,
   "scripts": {
-    "test": "echo \"Error: no test specified\" && exit 1",
-    "dev": "wxt",
-    "build": "wxt build",
-    "build:firefox": "wxt build -b firefox",
-    "zip:firefox": "wxt zip -b firefox",
-    "postinstall": "wxt prepare"
-  },
-  "repository": {
-    "type": "git",
-    "url": "git+https://github.com/cowburrs/browser-tweaks.git"
-  },
-  "keywords": [],
-  "author": "",
-  "license": "ISC",
-  "type": "commonjs",
-  "bugs": {
-    "url": "https://github.com/cowburrs/browser-tweaks/issues"
-  },
-  "homepage": "https://github.com/cowburrs/browser-tweaks#readme",
-  "devDependencies": {
-    "typescript": "^7.0.2",
-    "wxt": "^0.21.5"
+    "build": "node build-userscript.mjs"
   }
 }
