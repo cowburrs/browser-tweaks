@@ -1,8 +1,16 @@
 {
   "name": "browser-tweaks",
   "version": "1.0.0",
-  "private": true,
   "scripts": {
-    "build": "node build-userscript.mjs"
+    "dev": "wxt",
+    "build": "wxt build",
+    "build:firefox": "wxt build -b firefox",
+    "zip:firefox": "wxt zip -b firefox",
+    "postinstall": "wxt prepare"
+  },
+  "private": true,
+  "devDependencies": {
+    "typescript": "^7.0.2",
+    "wxt": "^0.21.5"
   }
 }
