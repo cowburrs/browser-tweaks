@@ -1,0 +1,9 @@
+node_modules/
+.output/
+.wxt/
+web-ext-artifacts/
+.direnv/
+result
+*.log
+.env
+.DS_Store
